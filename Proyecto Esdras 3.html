@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Acentuación del Español</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      margin: 0;
+      background: linear-gradient(135deg, #e0e7ff, #f8fafc);
+      color: #333;
+    }
+    header {
+      background: linear-gradient(90deg, #1e3a8a, #2563eb);
+      color: #fff;
+      padding: 30px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin-bottom: 5px;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      background: #1e293b;
+    }
+    nav button {
+      background: none;
+      border: none;
+      color: #fff;
+      padding: 14px 18px;
+      cursor: pointer;
+      font-size: 15px;
+      transition: background 0.3s;
+    }
+    nav button:hover, nav button.active {
+      background: #334155;
+    }
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      padding: 25px;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+    }
+    section {
+      display: none;
+      animation: fade 0.4s ease-in;
+    }
+    section.active {
+      display: block;
+    }
+    h2 {
+      color: #1e3a8a;
+    }
+    h3 {
+      color: #2563eb;
+    }
+    ul {
+      margin-left: 20px;
+    }
+    .ejercicio {
+      margin-top: 20px;
+      padding: 15px;
+      background: #f1f5f9;
+      border-left: 6px solid #2563eb;
+      border-radius: 8px;
+    }
+    .ejercicio button {
+      margin-top: 10px;
+      padding: 8px 14px;
+      border: none;
+      background: #2563eb;
+      color: #fff;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .ejercicio button:hover {
+      background: #1d4ed8;
+    }
+    .respuesta {
+      display: none;
+      margin-top: 10px;
+      font-weight: bold;
+      color: #047857;
+    }
+    footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      color: #555;
+    }
+    @keyframes fade {
+      from { opacity: 0; transform: translateY(5px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Acentuación y Separación Silábica</h1>
+  <p>Aprende palabras agudas, graves, esdrújulas, sobreesdrújulas, diptongos e hiatos</p>
+</header>
+
+<nav>
+  <button class="active" onclick="mostrar('inicio', this)">Inicio</button>
+  <button onclick="mostrar('agudas', this)">Agudas</button>
+  <button onclick="mostrar('graves', this)">Graves</button>
+  <button onclick="mostrar('esdrujulas', this)">Esdrújulas</button>
+  <button onclick="mostrar('sobreesdrujulas', this)">Sobreesdrújulas</button>
+  <button onclick="mostrar('diptongos', this)">Diptongos</button>
+  <button onclick="mostrar('hiatos', this)">Hiatos</button>
+</nav>
+
+<main>
+
+  <section id="inicio" class="active">
+    <h2>Introducción general</h2>
+    <p>La acentuación es una parte fundamental de la ortografía del español y resulta indispensable para una correcta escritura y comprensión de los textos, especialmente en el nivel de bachillerato, donde se exige mayor precisión lingüística.</p>
+    <p>En español, todas las palabras tienen una sílaba tónica, es decir, una sílaba que se pronuncia con mayor intensidad. Sin embargo, no todas las palabras llevan tilde. El uso correcto del acento ortográfico depende de la posición de la sílaba tónica, de la terminación de la palabra y de ciertos fenómenos vocálicos como el diptongo y el hiato.</p>
+    <p>En esta página estudiarás de manera detallada:</p>
+    <ul>
+      <li>Las reglas de acentuación de las palabras agudas, graves, esdrújulas y sobreesdrújulas.</li>
+      <li>Las normas que rigen el uso del acento en diptongos e hiatos.</li>
+      <li>Situaciones especiales y excepciones frecuentes.</li>
+    </ul>
+    <p>Cada sección incluye definiciones ampliadas, reglas claras, explicaciones de uso y ejercicios diseñados para reforzar el aprendizaje.</p>
+  </section>
+
+  <section id="agudas">
+    <h2>Palabras agudas</h2>
+    <p>Las palabras agudas son aquellas cuya sílaba tónica se encuentra en la última sílaba. Son muy frecuentes en el español y aparecen tanto en el lenguaje cotidiano como en textos académicos.</p>
+    <p><strong>Regla general:</strong> Las palabras agudas llevan tilde cuando terminan en <strong>n</strong>, <strong>s</strong> o <strong>vocal</strong>. Si terminan en cualquier otra consonante, no se acentúan gráficamente.</p>
+    <p><strong>Situaciones en las que se aplica la regla:</strong></p>
+    <ul>
+      <li>Cuando la palabra termina en vocal: café, sofá, rubí.</li>
+      <li>Cuando termina en -n o -s precedidas de vocal: canción, jamás, compás.</li>
+      <li>No llevan tilde si terminan en consonante distinta de n o s: reloj, pared, cantar.</li>
+    </ul>
+    <p>Es importante considerar que la presencia de diptongos o hiatos puede modificar la acentuación, como ocurre en palabras como <em>país</em> o <em>baúl</em>.</p>
+    <h3>Ejemplos:</h3>
+    <ul>
+      <li>café</li>
+      <li>canción</li>
+      <li>jamás</li>
+      <li>reloj (no lleva tilde)</li>
+    </ul>
+
+    <div class="ejercicio">
+      <p><strong>Ejercicio:</strong> Identifica la palabra aguda que debe llevar tilde según la regla general.</p>
+      <p>a) pared &nbsp; b) cafe &nbsp; c) compas</p>
+      <button onclick="this.nextElementSibling.style.display='block'">Ver respuesta</button>
+      <div class="respuesta">Respuesta correcta: <strong>compás</strong></div>
+    </div>
+  </section>
+
+  <section id="graves">
+    <h2>Palabras graves (o llanas)</h2>
+    <p>Las palabras graves, también llamadas llanas, son aquellas cuya sílaba tónica se localiza en la penúltima sílaba. Constituyen la mayoría de las palabras del español.</p>
+    <p><strong>Regla general:</strong> Las palabras graves llevan tilde cuando <strong>NO</strong> terminan en vocal, ni en <strong>n</strong> ni en <strong>s</strong>.</p>
+    <p><strong>Situaciones de aplicación:</strong></p>
+    <ul>
+      <li>Se acentúan cuando terminan en consonante distinta de n o s: árbol, lápiz, fácil.</li>
+      <li>No se acentúan cuando terminan en vocal, n o s: mesa, joven, lunes.</li>
+    </ul>
+    <p>Existen excepciones importantes relacionadas con el hiato. Por ejemplo, palabras como <em>país</em> o <em>raíz</em> son graves y llevan tilde para romper el diptongo.</p>
+    <h3>Ejemplos:</h3>
+    <ul>
+      <li>árbol</li>
+      <li>fácil</li>
+      <li>lápiz</li>
+      <li>mesa (no lleva tilde)</li>
+    </ul>
+
+    <div class="ejercicio">
+      <p><strong>Ejercicio:</strong> ¿Cuál de las siguientes palabras graves está correctamente acentuada?</p>
+      <p>a) lapiz &nbsp; b) facil &nbsp; c) árbol</p>
+      <button onclick="this.nextElementSibling.style.display='block'">Ver respuesta</button>
+      <div class="respuesta">Respuesta correcta: <strong>árbol</strong></div>
+    </div>
+  </section>
+
+  <section id="esdrujulas">
+    <h2>Palabras esdrújulas</h2>
+    <p>Las palabras esdrújulas son aquellas cuya sílaba tónica se encuentra en la antepenúltima sílaba. Su correcta identificación es sencilla, ya que siguen una regla fija.</p>
+    <p><strong>Regla general:</strong> <strong>Todas las palabras esdrújulas llevan tilde</strong>, sin importar la letra con la que terminen.</p>
+    <p>Estas palabras suelen aparecer en sustantivos, adjetivos y formas verbales. Son comunes en el lenguaje académico y científico.</p>
+    <h3>Ejemplos:</h3>
+    <ul>
+      <li>música</li>
+      <li>pájaro</li>
+      <li>rápido</li>
+      <li>teléfono</li>
+    </ul>
+
+    <div class="ejercicio">
+      <p><strong>Ejercicio:</strong> Señala la palabra esdrújula correctamente escrita.</p>
+      <p>a) pajaro &nbsp; b) telefono &nbsp; c) música</p>
+      <button onclick="this.nextElementSibling.style.display='block'">Ver respuesta</button>
+      <div class="respuesta">Respuesta correcta: <strong>música</strong></div>
+    </div>
+  </section>
+
+  <section id="sobreesdrujulas">
+    <h2>Palabras sobreesdrújulas</h2>
+    <p>Las palabras sobreesdrújulas son aquellas cuya sílaba tónica se encuentra antes de la antepenúltima sílaba. Generalmente se forman al añadir pronombres enclíticos a verbos.</p>
+    <p><strong>Regla general:</strong> <strong>Todas las palabras sobreesdrújulas llevan tilde</strong>.</p>
+    <p>Son frecuentes en construcciones verbales como órdenes o explicaciones detalladas.</p>
+    <h3>Ejemplos:</h3>
+    <ul>
+      <li>dígamelo</li>
+      <li>explícaselo</li>
+      <li>rápidamente</li>
+    </ul>
+
+    <div class="ejercicio">
+      <p><strong>Ejercicio:</strong> Identifica la palabra sobreesdrújula.</p>
+      <p>a) rapidamente &nbsp; b) dígamelo &nbsp; c) teléfono</p>
+      <button onclick="this.nextElementSibling.style.display='block'">Ver respuesta</button>
+      <div class="respuesta">Respuesta correcta: <strong>dígamelo</strong></div>
+    </div>
+  </section>
+
+  <section id="diptongos">
+    <h2>Diptongos</h2>
+    <p>El diptongo ocurre cuando dos vocales se pronuncian en una misma sílaba. En español, se forma generalmente por la combinación de una vocal fuerte (a, e, o) y una vocal débil (i, u), o por dos vocales débiles juntas.</p>
+    <p><strong>Reglas importantes:</strong></p>
+    <ul>
+      <li>Si hay una vocal débil átona junto a una fuerte, se forma diptongo: tierra, cuidado.</li>
+      <li>Dos vocales débiles juntas también forman diptongo: fui, ciudad.</li>
+      <li>La tilde se coloca según las reglas generales de acentuación.</li>
+    </ul>
+    <h3>Ejemplos:</h3>
+    <ul>
+      <li>tierra</li>
+      <li>cuidado</li>
+      <li>ciudad</li>
+      <li>fui</li>
+    </ul>
+
+    <div class="ejercicio">
+      <p><strong>Ejercicio:</strong> ¿Cuál palabra contiene un diptongo?</p>
+      <p>a) poeta &nbsp; b) río &nbsp; c) ciudad</p>
+      <button onclick="this.nextElementSibling.style.display='block'">Ver respuesta</button>
+      <div class="respuesta">Respuesta correcta: <strong>ciudad</strong></div>
+    </div>
+  </section>
+
+  <section id="hiatos">
+    <h2>Hiatos</h2>
+    <p>El hiato se produce cuando dos vocales contiguas pertenecen a sílabas diferentes. Este fenómeno influye directamente en la acentuación.</p>
+    <p><strong>Tipos de hiato:</strong></p>
+    <ul>
+      <li>Dos vocales fuertes juntas: poeta, teatro.</li>
+      <li>Vocal débil tónica junto a una fuerte: país, río, maíz.</li>
+    </ul>
+    <p>En el segundo caso, la vocal débil siempre lleva tilde, incluso si contradice las reglas generales.</p>
+    <h3>Ejemplos:</h3>
+    <ul>
+      <li>poeta</li>
+      <li>país</li>
+      <li>río</li>
+      <li>maíz</li>
+    </ul>
+
+    <div class="ejercicio">
+      <p><strong>Ejercicio:</strong> Identifica la palabra con hiato acentuado.</p>
+      <p>a) ciudad &nbsp; b) fui &nbsp; c) país</p>
+      <button onclick="this.nextElementSibling.style.display='block'">Ver respuesta</button>
+      <div class="respuesta">Respuesta correcta: <strong>país</strong></div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>Proyecto Comunicación y Sociedad 5° "F" Área de ciencias aplicadas</p>
+</footer>
+
+<script>
+  function mostrar(id, boton) {
+    const secciones = document.querySelectorAll('main section');
+    const botones = document.querySelectorAll('nav button');
+
+    secciones.forEach(sec => sec.classList.remove('active'));
+    botones.forEach(btn => btn.classList.remove('active'));
+
+    document.getElementById(id).classList.add('active');
+    boton.classList.add('active');
+  }
+</script>
+
+</body>
+</html>
